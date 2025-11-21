@@ -5,8 +5,11 @@ class Poll(models.Model):
     subject = models.CharField("投票主題",max_length=64)
     desc = models.TextField("說明")
     creat = models.DateField("建立日期")
-
+    def __str__(self):
+        return str(self.id) + ")" + self.subjec
 class Option(models.Model):
     title = models.CharField("選項文字", max_length=64)
     votes = models.IntegerField("票數", default=0)
     poll_id = models.IntegerField("投票主題編號")
+    def __str__(self):
+        return str(self.poll_id) + ": " + self.title
