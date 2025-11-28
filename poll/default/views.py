@@ -1,6 +1,6 @@
 from django.shortcuts import render
 from .models import Poll, Option
-from django.views.generic import ListView, DAtailView
+from django.views.generic import ListView, DetailView
 
 # Create your views here.
 def poll_list(req):
