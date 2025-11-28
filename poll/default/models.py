@@ -12,6 +12,4 @@ class Option(models.Model):
     votes = models.IntegerField("票數", default=0)
     poll_id = models.IntegerField("投票主題編號")
     def __str__(self):
-        return "{} - {}".format(self.poll_id,self.title)
-        return f"{self.poll_id} - {self.title}"
-s
+        return f"{self.poll_id} - {self.title} : {self.votes}"
